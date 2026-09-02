@@ -1,119 +1,339 @@
 <div align="center">
-  
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" alt="Hi">
-  <h1>Hi there, I'm Gopal Maheshwari!</h1>
-  
-  <!-- Reliable Typing Animation -->
-  <a href="https://github.com/GopalMaheshwarii">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Competitive+Programmer+(Max+2125);CS+Undergrad+%40+MNNIT+Allahabad;Building+Scalable+Systems" alt="Typing SVG" />
-  </a>
-  <br/>
 
-  <!-- Social Badges -->
-  <a href="https://linkedin.com/in/gopal-maheshwari-/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a> 
-  <a href="https://youtube.com/@GopalMaheshwari-ApkaDost">
-    <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube">
-  </a> 
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gopalmalpani663@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  
-  <br/><br/>
-  
-  > **Passionate about scalable system design, complex problem-solving, and building high-impact applications.** 🚀
-  
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0f766e,100:06b6d4&text=Gopal%20Maheshwari&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Software%20Engineer%20%7C%20Competitive%20Programmer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn"/>
+
+<a href="https://github.com/GopalMaheshwarii">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+scalable+full-stack+systems+%F0%9F%9A%80;2100%2B+DSA+Problems+Solved+%E2%9A%A1;LeetCode+Max+Rating+2125+%F0%9F%8F%86;Codeforces+Specialist+%7C+Max+1515;Turning+ideas+into+production-ready+products." alt="Typing Animation"/>
+</a>
 
 <br/>
 
-## 👨‍💻 About Me
+<a href="https://linkedin.com/in/gopal-maheshwari-/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://leetcode.com/u/GopalMaheshwari/">
+<img src="https://img.shields.io/badge/LeetCode-2125-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+&nbsp;
+<a href="https://github.com/GopalMaheshwarii">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:gopalmalpani663@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-- 💻 **Engineering Complex Systems:** Currently building robust full-stack web applications with React.js, Node.js, Express, MongoDB, and Redis.
-- 🏆 **Competitive Coding:** Solved **2100+ DSA problems** across platforms, peaking at a LeetCode rating of **2125** and Codeforces **Specialist (1515)**.
-- 🌟 **Hackathons:** Secured Global Rank **663** in the Goldman Sachs Hackathon (out of ~16,000) and **2nd Runner-up** at CodeSangam.
-- 🧠 **Current Focus:** Deep diving into Advanced DSA, System Design, TypeScript, backend scalability, and AI API integrations.
-- 🎓 **Academics:** Maintained an 8.02 CPI at MNNIT and previously secured JEE Main AIR **5881**.
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=GopalMaheshwarii&style=flat-square&color=06b6d4&label=PROFILE+VIEWS"/>
 
-## 🚀 Featured Projects
-
-### ⚔️ [AlgoArena](https://algoarena.maheshwari.site/) — Full-Stack DSA Practice Platform
-> **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Judge0, Gemini API, Razorpay
-> 🔗 [Live Demo](https://algoarena.maheshwari.site/) | 💻 [GitHub](https://github.com/GopalMaheshwarii/Algoarena_v2.git) | 📹 [Video](https://drive.google.com/file/d/1t5mrcQ2Ha1lIsWZiozU0m0HukmCaBmeQ/view?usp=drive_link)
-* Engineered a platform with **37 REST endpoints** for problem authoring, code submissions, and protected contest lifecycles.
-* Integrated **Judge0** for batch execution of multi-language code and deployed the **Gemini API** for an AI-powered debugging chatbot.
-* Implemented secure auth (Google OAuth 2.0, JWT, Redis blacklisting) and server-side HMAC signature verification for payments.
-
-### 🏨 [WanderLust](https://wanderlust.maheshwari.site/) — Property Booking Platform
-> **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Razorpay, Tailwind CSS
-> 🔗 [Live Demo](https://wanderlust.maheshwari.site/) | 💻 [GitHub](https://github.com/GopalMaheshwarii/WanderLust.git) | 📹 [Video](https://drive.google.com/file/d/14cuhxauY-qsPQNXC-MxIVHW599khFWn4/view?usp=drive_link)
-* Built **18 REST endpoints** to handle property listings, pagination, filtering, and user-specific dashboards.
-* Designed a highly robust booking workflow that recalculates dates/taxes server-side, stores draft sessions in Redis, and strict rate-limits creation attempts.
-
-### 🍔 [Swiggy-Inspired Web App](https://swiggy.maheshwari.site/) — Real-Time Food Delivery UI
-> **Tech Stack:** React.js, Redux Toolkit, React Router, Tailwind CSS
-> 🔗 [Live Demo](https://swiggy.maheshwari.site/) | 💻 [GitHub](https://github.com/GopalMaheshwarii/Swiggy_Clone) | 📹 [Video](https://drive.google.com/file/d/1q6ZYfMmRSm1GNe5QdvErR0jkpxX3NP6o/view?usp=drive_link)
-* Streamed and rendered real-time production data using live third-party REST APIs.
-* Engineered centralized state management for complex shopping cart operations and optimized load times with custom Shimmer UI.
+</div>
 
 ---
 
-## 🏆 Milestones & Achievements
+## ⚡ About Me
+
+```javascript
+const gopal = {
+    education: "B.Tech CSE @ MNNIT Allahabad",
+    role: "Software Engineer / Full-Stack Developer",
+
+    competitiveProgramming: {
+        problemsSolved: "2100+",
+        leetcode: "2125 Max Rating",
+        codeforces: "Specialist · 1515"
+    },
+
+    building: [
+        "Scalable Full-Stack Applications",
+        "Backend Systems & REST APIs",
+        "Competitive Programming Solutions",
+        "AI-Powered Developer Products"
+    ],
+
+    currentlyLearning: [
+        "System Design",
+        "Backend Scalability",
+        "TypeScript",
+        "AI Integrations"
+    ],
+
+    philosophy: "Build. Break. Debug. Improve. Repeat."
+};
+```
+
+<div align="center">
+
+### `DSA × Backend × Systems × Product Engineering`
+
+</div>
+
+---
+
+## 🏆 Engineering Snapshot
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>2100+</h3>
+<b>DSA Problems</b>
+<br/>
+<sub>Across coding platforms</sub>
+</td>
+
+<td align="center" width="25%">
+<h3>2125</h3>
+<b>LeetCode Rating</b>
+<br/>
+<sub>Max Contest Rating</sub>
+</td>
+
+<td align="center" width="25%">
+<h3>Specialist</h3>
+<b>Codeforces</b>
+<br/>
+<sub>Max Rating 1515</sub>
+</td>
+
+<td align="center" width="25%">
+<h3>8.02</h3>
+<b>CPI</b>
+<br/>
+<sub>MNNIT Allahabad</sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+# 🚀 Featured Engineering Projects
+
+## ⚔️ AlgoArena
+
+### Full-Stack Competitive Programming Platform
+
+> A production-style coding platform built around online judging, contests, AI debugging, authentication and payments.
+
+**Tech:** `React.js` · `Node.js` · `Express.js` · `MongoDB` · `Redis` · `Judge0` · `Gemini API` · `Razorpay`
+
+<p>
+<a href="https://algoarena.maheshwari.site/">
+<img src="https://img.shields.io/badge/LIVE-DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/GopalMaheshwarii/Algoarena_v2">
+<img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://drive.google.com/file/d/1t5mrcQ2Ha1lIsWZiozU0m0HukmCaBmeQ/view">
+<img src="https://img.shields.io/badge/DEMO-VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+</p>
+
+- ⚙️ Engineered **37 REST APIs** covering problem authoring, submissions, contests and protected application workflows.
+- 🧠 Integrated **Gemini API** for AI-assisted debugging and programming guidance.
+- ⚡ Integrated **Judge0 batch execution** for multi-language code evaluation against visible and hidden test cases.
+- 🔐 Implemented **Google OAuth 2.0, JWT authentication and Redis token blacklisting**.
+- 💳 Added premium workflows using **Razorpay with server-side HMAC signature verification**.
+- 🏁 Built timed contests, submission history, rankings, progress tracking and administrative tooling.
+
+---
+
+## 🏨 WanderLust
+
+### Full-Stack Property Booking Platform
+
+> A booking platform focused on secure reservation workflows, server-side pricing validation and scalable data handling.
+
+**Tech:** `React.js` · `Node.js` · `Express.js` · `MongoDB` · `Redis` · `Razorpay` · `Tailwind CSS`
+
+<p>
+<a href="https://wanderlust.maheshwari.site/">
+<img src="https://img.shields.io/badge/LIVE-DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/GopalMaheshwarii/WanderLust">
+<img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://drive.google.com/file/d/14cuhxauY-qsPQNXC-MxIVHW599khFWn4/view">
+<img src="https://img.shields.io/badge/DEMO-VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+</p>
+
+- 🏠 Developed **18 REST APIs** for listings, filtering, pagination, user dashboards and booking workflows.
+- 🛡️ Revalidated **dates, pricing and taxes server-side** instead of trusting client-provided values.
+- ⚡ Used **Redis** for temporary booking sessions and protection of sensitive workflows.
+- 🚦 Added strict rate limiting around booking creation endpoints.
+- 💳 Integrated secure payment flows using **Razorpay**.
+
+---
+
+## 🍔 Swiggy-Inspired Web App
+
+### Real-Time Food Discovery & Cart Experience
+
+> A responsive frontend application consuming live restaurant data with centralized application state.
+
+**Tech:** `React.js` · `Redux Toolkit` · `React Router` · `Tailwind CSS` · `REST APIs`
+
+<p>
+<a href="https://swiggy.maheshwari.site/">
+<img src="https://img.shields.io/badge/LIVE-DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/GopalMaheshwarii/Swiggy_Clone">
+<img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://drive.google.com/file/d/1q6ZYfMmRSm1GNe5QdvErR0jkpxX3NP6o/view">
+<img src="https://img.shields.io/badge/DEMO-VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+</p>
+
+- 🌐 Integrated live third-party APIs to fetch and render production restaurant data.
+- 🛒 Built centralized cart state using **Redux Toolkit**.
+- 🔎 Implemented restaurant discovery, filtering and dynamic routing.
+- ✨ Improved perceived loading performance using custom **Shimmer UI states**.
+
+---
+
+# 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,java,js,ts,python&theme=dark"/>
+
+<br/><br/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,redux,html,css,tailwind,bootstrap,vite&theme=dark"/>
+
+<br/><br/>
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&theme=dark"/>
+
+<br/><br/>
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,docker&theme=dark"/>
+
+</div>
+
+---
+
+# 🧠 What I Care About
+
+<div align="center">
+
+`Data Structures & Algorithms`
+&nbsp; • &nbsp;
+`Backend Engineering`
+&nbsp; • &nbsp;
+`System Design`
+
+`Distributed Systems`
+&nbsp; • &nbsp;
+`Database Design`
+&nbsp; • &nbsp;
+`API Architecture`
+
+`Performance`
+&nbsp; • &nbsp;
+`Scalability`
+&nbsp; • &nbsp;
+`Developer Experience`
+
+</div>
+
+---
+
+# 🏆 Achievements
 
 <details>
-  <summary><b>Click to reveal my achievements</b></summary>
-  <br/>
-  <ul>
-    <li>🥇 <b>Goldman Sachs Hackathon 2026:</b> Secured Global Rank <b>663</b> out of ~16,000 participants.</li>
-    <li>🥈 <b>CodeSangam Hackathon:</b> Secured <b>2nd Runner-up</b> position.</li>
-    <li>🏅 <b>Avishkar Code Hackathon:</b> Secured <b>5th Runner-up</b> position.</li>
-    <li>💻 <b>CP Ranks:</b> LeetCode Max Rating <b>2125</b> (Global Ranks: 406, 451, 467, 530) and Codeforces <b>Specialist</b>.</li>
-    <li>🎓 <b>JEE Main 2023:</b> Secured All India Rank <b>5881</b> among 12+ Lakh candidates.</li>
-    <li>👔 <b>Leadership:</b> Served as Social Department Lead for OrionAI, a college startup.</li>
-  </ul>
+<summary><b>⚡ Competitive Programming & Hackathons</b></summary>
+
+<br/>
+
+- 🥇 **Goldman Sachs Hackathon 2026** — Global Rank **663 / ~16,000**
+- 🥉 **CodeSangam Hackathon** — **2nd Runner-up**
+- 🏅 **Avishkar Code Hackathon** — **5th Runner-up**
+- 💻 **LeetCode Max Rating:** **2125**
+- 🌍 **LeetCode Global Contest Ranks:** `406` · `451` · `467` · `530`
+- 🔵 **Codeforces Specialist** — Max Rating **1515**
+- 🧩 Solved **2100+ Data Structures & Algorithms problems**
+
+</details>
+
+<details>
+<summary><b>🎓 Academics & Leadership</b></summary>
+
+<br/>
+
+- 🎯 **JEE Main 2023 AIR 5881** among 12+ lakh candidates
+- 🎓 B.Tech in **Computer Science & Engineering — MNNIT Allahabad**
+- 📊 Current CPI — **8.02**
+- 👔 Served as **Social Department Lead at OrionAI**
+
 </details>
 
 ---
 
-## 🛠️ Technical Arsenal
+# 📊 GitHub Analytics
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" /> 
-<img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> 
-<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> 
-<img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" /> 
-<img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> 
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GopalMaheshwarii&show_icons=true&hide_border=true&theme=transparent&title_color=22d3ee&icon_color=22d3ee&text_color=cbd5e1&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GopalMaheshwarii&layout=compact&hide_border=true&theme=transparent&title_color=22d3ee&text_color=cbd5e1" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=GopalMaheshwarii&theme=transparent&hide_border=true&stroke=22D3EE&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8"/>
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GopalMaheshwarii&bg_color=00000000&color=22d3ee&line=06b6d4&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+# 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in discussing **software engineering, scalable systems, competitive programming and ambitious products.**
+
+<br/>
+
+<a href="https://linkedin.com/in/gopal-maheshwari-/">
+<img src="https://img.shields.io/badge/LinkedIn-Gopal%20Maheshwari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:gopalmalpani663@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-gopalmalpani663%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://youtube.com/@GopalMaheshwari-ApkaDost">
+<img src="https://img.shields.io/badge/YouTube-Gopal%20Maheshwari-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
 <br/><br/>
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" /> 
-<img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" /> 
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> 
-<img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> 
-<img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" /> 
-<img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" /> 
-<img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /> 
-<br/><br/>
+### `Thanks for visiting — keep building. ⚡`
 
-**Backend & Databases**<br/>
-<img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS" /> 
-<img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express" /> 
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /> 
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> 
-<img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /> 
-<br/><br/>
-
-**Tools & Platforms**<br/>
-<img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> 
-<img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> 
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /> 
-<img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /> 
-<img src="https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,50:0f766e,100:06b6d4"/>
 
 </div>
