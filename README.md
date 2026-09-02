@@ -2,13 +2,13 @@
 
 ### 🚀 Full-Stack Developer | Competitive Programmer | CS Undergrad @ MNNIT Allahabad
 
-I am a Computer Science and Engineering student at Motilal Nehru National Institute of Technology (MNNIT) Allahabad, passionate about scalable system design, complex problem-solving, and building high-impact applications[cite: 1]. 
+I am a Computer Science and Engineering student at Motilal Nehru National Institute of Technology (MNNIT) Allahabad, passionate about scalable system design, complex problem-solving, and building high-impact applications. 
 
-- 💻 **Engineering Complex Systems:** Currently building robust full-stack web applications with React.js, Node.js, Express, MongoDB, and Redis[cite: 1].
-- 🏆 **Competitive Coding:** Solved 2100+ DSA problems across platforms, peaking at a LeetCode rating of 2125 and Codeforces Specialist (1515)[cite: 1].
-- 🌟 **Hackathons:** Secured Global Rank 663 in the Goldman Sachs Hackathon (out of ~16,000) and 2nd Runner-up at CodeSangam[cite: 1].
-- 🧠 **Current Focus:** Deep diving into Advanced DSA, System Design, TypeScript, backend scalability, and AI API integrations[cite: 1].
-- 🎓 **Academics:** Maintained an 8.02 CPI and previously secured JEE Main AIR 5881[cite: 1].
+- 💻 **Engineering Complex Systems:** Currently building robust full-stack web applications with React.js, Node.js, Express, MongoDB, and Redis.
+- 🏆 **Competitive Coding:** Solved 2100+ DSA problems across platforms, peaking at a LeetCode rating of 2125 and Codeforces Specialist (1515).
+- 🌟 **Hackathons:** Secured Global Rank 663 in the Goldman Sachs Hackathon (out of ~16,000) and 2nd Runner-up at CodeSangam.
+- 🧠 **Current Focus:** Deep diving into Advanced DSA, System Design, TypeScript, backend scalability, and AI API integrations.
+- 🎓 **Academics:** Maintained an 8.02 CPI and previously secured JEE Main AIR 5881.
 - 🤝 **Collaboration:** Open to contributing to full-stack apps, developer tools, coding platforms, and open source.
 
 ## 🌐 Connect with Me:
@@ -21,31 +21,31 @@ I am a Computer Science and Engineering student at Motilal Nehru National Instit
 ## 🚀 Featured Projects
 
 ### ⚔️ [AlgoArena] - Full-Stack DSA Practice Platform
-- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Judge0, Gemini API, Razorpay[cite: 1].
-- Engineered a platform with 37 REST endpoints for problem authoring, code submissions, and protected contest lifecycles[cite: 1].
-- Integrated Judge0 for batch execution of multi-language code and deployed the Gemini API for an AI-powered debugging chatbot[cite: 1].
-- Implemented secure auth (Google OAuth 2.0, JWT, Redis blacklisting) and server-side HMAC signature verification for payments[cite: 1].
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Judge0, Gemini API, Razorpay.
+- Engineered a platform with 37 REST endpoints for problem authoring, code submissions, and protected contest lifecycles.
+- Integrated Judge0 for batch execution of multi-language code and deployed the Gemini API for an AI-powered debugging chatbot.
+- Implemented secure auth (Google OAuth 2.0, JWT, Redis blacklisting) and server-side HMAC signature verification for payments.
 
 ### 🏨 [WanderLust] - Property Booking Platform
-- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Razorpay, Tailwind CSS[cite: 1].
-- Built 18 REST endpoints to handle property listings, pagination, filtering, and user-specific dashboards[cite: 1].
-- Designed a highly robust booking workflow that recalculates dates/taxes server-side, stores draft sessions in Redis, and strict rate-limits creation attempts[cite: 1].
+- **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Redis, Razorpay, Tailwind CSS.
+- Built 18 REST endpoints to handle property listings, pagination, filtering, and user-specific dashboards.
+- Designed a highly robust booking workflow that recalculates dates/taxes server-side, stores draft sessions in Redis, and strict rate-limits creation attempts.
 
 ### 🍔 [Swiggy-Inspired Web App] - Real-Time Food Delivery UI
-- **Tech Stack:** React.js, Redux Toolkit, React Router, Tailwind CSS[cite: 1].
-- Streamed and rendered real-time production data using live third-party REST APIs[cite: 1].
-- Engineered centralized state management for complex shopping cart operations and optimized load times with custom Shimmer UI[cite: 1].
+- **Tech Stack:** React.js, Redux Toolkit, React Router, Tailwind CSS.
+- Streamed and rendered real-time production data using live third-party REST APIs.
+- Engineered centralized state management for complex shopping cart operations and optimized load times with custom Shimmer UI.
 
 ---
 
 ## 🏆 Milestones & Achievements
 
-- 🥇 **Goldman Sachs Hackathon 2026:** Secured Global Rank 663 out of ~16,000 participants[cite: 1].
-- 🥈 **CodeSangam Hackathon:** Secured 2nd Runner-up position[cite: 1].
-- 🏅 **Avishkar Code Hackathon:** Secured 5th Runner-up position[cite: 1].
-- 💻 **Competitive Programming Ranks:** LeetCode Max Rating 2125 (Global Ranks: 406, 451, 467, 530) and Codeforces Specialist[cite: 1].
-- 🎓 **JEE Main 2023:** Secured All India Rank 5881 among 12+ Lakh candidates[cite: 1].
-- 👔 **Leadership:** Served as Social Department Lead for OrionAI, a college startup[cite: 1].
+- 🥇 **Goldman Sachs Hackathon 2026:** Secured Global Rank 663 out of ~16,000 participants.
+- 🥈 **CodeSangam Hackathon:** Secured 2nd Runner-up position.
+- 🏅 **Avishkar Code Hackathon:** Secured 5th Runner-up position.
+- 💻 **Competitive Programming Ranks:** LeetCode Max Rating 2125 (Global Ranks: 406, 451, 467, 530) and Codeforces Specialist.
+- 🎓 **JEE Main 2023:** Secured All India Rank 5881 among 12+ Lakh candidates.
+- 👔 **Leadership:** Served as Social Department Lead for OrionAI, a college startup.
 
 ---
 
