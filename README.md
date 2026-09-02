@@ -1,6 +1,6 @@
 # 💫 Hi there, I'm Gopal Maheshwari! 👋
 
-### 🚀 Full-Stack Developer | Competitive Programmer | CS Undergrad @ MNNIT Allahabad[cite: 1]
+### 🚀 Full-Stack Developer | Competitive Programmer | CS Undergrad @ MNNIT Allahabad
 
 I am a Computer Science and Engineering student at Motilal Nehru National Institute of Technology (MNNIT) Allahabad, passionate about scalable system design, complex problem-solving, and building high-impact applications[cite: 1]. 
 
